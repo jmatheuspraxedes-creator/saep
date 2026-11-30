@@ -1,0 +1,320 @@
+/* ============================================
+   SAEP - Clínica Veterinária
+   Style Alternativo (para você personalizar)
+   ============================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2ff;
+    color: #1e1b4b;
+    line-height: 1.5;
+}
+
+/* ---------- Topbar ---------- */
+.topbar {
+    background: #4f46e5;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(79, 70, 229, 0.25);
+}
+
+.topbar strong {
+    font-size: 1.25rem;
+}
+
+.topbar a {
+    color: #c7d2fe;
+    text-decoration: none;
+    margin-left: 14px;
+}
+
+.topbar a:hover {
+    color: white;
+}
+
+/* ---------- Container ---------- */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 32px auto;
+}
+
+/* ---------- Login ---------- */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 390px;
+    padding: 42px 36px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.22);
+    text-align: center;
+}
+
+.login-card h1 {
+    color: #4f46e5;
+    font-size: 2.1rem;
+    margin-bottom: 6px;
+}
+
+.login-card p {
+    color: #6b7280;
+    margin-bottom: 28px;
+}
+
+/* ---------- Forms ---------- */
+label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #374151;
+    text-align: left;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #f9fafb;
+    transition: 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+    background: white;
+}
+
+/* ---------- Buttons ---------- */
+button,
+.button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: #4f46e5;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+.button:hover {
+    background: #4338ca;
+}
+
+.button.secondary {
+    background: #6b7280;
+}
+
+.button.secondary:hover {
+    background: #4b5563;
+}
+
+.button-login {
+    width: 100%;
+    margin-top: 26px;
+    padding: 14px;
+    font-size: 16px;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.card {
+    background: white;
+    padding: 24px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #4f46e5;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card span {
+    display: block;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.card strong {
+    display: block;
+    font-size: 2rem;
+    margin-top: 8px;
+    color: #4f46e5;
+}
+
+/* ---------- Page title ---------- */
+.page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.page-title h1 {
+    font-size: 1.65rem;
+    color: #1e1b4b;
+}
+
+.page-title p {
+    color: #6b7280;
+}
+
+/* ---------- Table ---------- */
+.table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 14px;
+    margin-top: 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background: #f5f3ff;
+    font-weight: 600;
+    color: #3730a3;
+    font-size: 0.9rem;
+}
+
+tr:hover td {
+    background: #faf5ff;
+}
+
+td a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Form container ---------- */
+.form-container {
+    max-width: 620px;
+    background: white;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.form-container h1 {
+    margin-bottom: 12px;
+    color: #1e1b4b;
+}
+
+/* ---------- Alerts ---------- */
+.alert {
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin: 16px 0;
+    font-size: 0.95rem;
+}
+
+.alert.error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.alert.success {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+}
+
+/* ---------- Search ---------- */
+.search-box {
+    margin: 22px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    max-width: 340px;
+}
+
+/* ---------- Actions ---------- */
+.actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
